@@ -7,11 +7,11 @@
 <!-- waka-box start -->
 #### <a href="https://gist.github.com/92c8d5b388768c10efcba86e82b7c4fb" target="_blank">📊 每周工作报告</a>
 ```text
-TypeScript               🕓 11h29m ####--------- 30.9%
-Markdown                 🕓 9h43m  ###---------- 26.1%
-Other                    🕓 4h47m  ##----------- 12.9%
-Vue                      🕓 3h3m   #------------  8.2%
-Text                     🕓 1h21m  -------------  3.6%
+Markdown                 🕓 10h25m ####--------- 29.4%
+TypeScript               🕓 10h19m ####--------- 29.1%
+Other                    🕓 4h31m  ##----------- 12.8%
+Vue                      🕓 3h1m   #------------  8.5%
+JavaScript               🕓 1h13m  -------------  3.5%
 ```
 <!-- Powered by https://github.com/journey-ad/waka-box-go . -->
 <!-- waka-box end -->
